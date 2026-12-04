@@ -18,11 +18,11 @@
 "available": true, "tags": ["Halal", "Spicy", "Contains seafood"] },
             { "id": "2418986-m6", "name": "Mac and Cheese", "description": "Baked macaroni in a three-cheese sauce", "price": 7, "category": "Pasta", 
 "available": true, "tags": ["Halal", "Vegetarian", "Dairy"] },
-            { "id": "2418986-m7", "name": "Teh Tarik", "description": "Milk tea served with hot or iced", "price": 2.8, "category": "Drinks", 
+            { "id": "2418986-m7", "name": "Teh Tarik", "description": "Milk tea served with hot or iced", "price": 2.5, "category": "Drinks", 
 "available": true, "tags": ["Halal", "Dairy"] },
-            { "id": "2418986-m8", "name": "Chocolate Lava Cake", "description": "Chocolate cake with a molten centre", "price": 6, "category": "Desserts", 
+            { "id": "2418986-m8", "name": "Chocolate Lava Cake", "description": "Chocolate cake with a molten centre", "price": 10, "category": "Desserts", 
 "available": true, "tags": ["Halal", "Vegetarian", "Dairy"] },
-            { "id": "2418986-m9", "name": "Pisang Goreng Cheese", "description": "Fried banana fritters topped with grated cheese and chocolate", "price": 5, "category": "Desserts", 
+            { "id": "2418986-m9", "name": "Pisang Goreng Cheese", "description": "Fried banana fritters topped with grated cheese and chocolate", "price": 10, "category": "Desserts", 
 "available": true, "tags": ["Halal", "Vegetarian", "Dairy"] }
 ]
 },
