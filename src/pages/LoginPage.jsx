@@ -7,7 +7,7 @@ function LoginPage() {
   const { login, loginWithGoogle } = useAuth()
   const navigate = useNavigate()
   const location = useLocation()
-  const goTo = location.state?.from ?? '/' // where the guest was going
+  const goTo = location.state?.from ?? '/' 
 
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
