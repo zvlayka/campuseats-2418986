@@ -47,3 +47,10 @@ Add a new section every week, before you tag. Did not use AI? Write "None" under
 - What I asked for: Help with the vendor dashboard and my feature
 - What I kept, changed or rejected, and why: For my feature, I added tag checkboxes to the dashboard for adding and editing items and a setItemTags function. 
 - One thing the AI got wrong and how I fixed it: The CSS was not quite right so I fixed the styling myself
+
+## Week 8
+
+- Tool(s): Claude
+- What I asked for: Fixing Google login on my phone and fixing the dietary filter so that when a student selects Vegetarian and Dairy free, it only shows food that matches both tags.
+- What I kept, changed or rejected, and why: For my feature, I added filterByAllTags in features.js with 3 tests (no ticks, one tag, two tags) and used it in VendorPage. I also changed the URL to the correct one and after that the website could load properly on my phone.
+- One thing the AI got wrong and how I fixed it: When I tried to log in with Google on my phone, it showed an error. I fixed it by changing the URL to match the one on my laptop and then it worked properly

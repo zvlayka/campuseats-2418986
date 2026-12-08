@@ -1,8 +1,10 @@
+import { useMemo } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
 import { useAuth } from '../hooks/useAuth.js'
 import { useLocalStorage } from '../hooks/useLocalStorage.js'
 import { useVendor } from '../hooks/useVendor.js'
 import { useMenuByTags } from '../hooks/useMenuByTags.js'
+import { filterByAllTags } from '../features.js'
 import MenuList from '../components/MenuList.jsx'
 import TagFilter from '../components/TagFilter.jsx'
 import { Loading, ErrorMessage } from '../components/Status.jsx'
@@ -27,9 +29,16 @@ function VendorMenu({ savedTags = [], onSaveTags }) {
   const selectedTags = searchParams.has('tag') ? searchParams.getAll('tag') : savedTags
   const allTags = [...new Set(menu.flatMap((item) => item.tags ?? []))]
   const activeTags = selectedTags.filter((t) => allTags.includes(t)).slice(0, 10)
+  const tagKey = activeTags.join('|')
 
-  // Week 6 
+  // Week 6
   const { items: filteredMenu, error: filterError } = useMenuByTags(id, activeTags)
+
+  // Week 8 
+  const shown = useMemo(
+    () => filterByAllTags(filteredMenu ?? menu, tagKey ? tagKey.split('|') : []),
+    [filteredMenu, menu, tagKey],
+  )
 
   function handleToggleTag(tag) {
     const next = selectedTags.includes(tag)
@@ -45,8 +54,7 @@ function VendorMenu({ savedTags = [], onSaveTags }) {
   }
   if (!vendor) return <p>Vendor not found. <Link to="/">Back to vendors</Link></p>
 
-  const shown = filteredMenu ?? menu 
-    const items = shown.map((item) => ({ ...item, vendorName: vendor.name, vendorOwnerUid: vendor.ownerUid ?? null }))
+  const items = shown.map((item) => ({ ...item, vendorName: vendor.name, vendorOwnerUid: vendor.ownerUid ?? null }))
 
   return (
     <section>

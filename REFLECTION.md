@@ -66,3 +66,23 @@ Answer each question in 4–8 sentences, in your own words.
 3. Why is hiding the vendor buttons in React not enough to stop a student changing a menu price? What actually stops it?
 
 - It only hides things on the website. A student can still open the browser console and try to change the menu price directly. The real protection comes from firestore.rules because Firestore checks every request before allowing someone to change the data. 
+
+# Week 8 reflection
+
+Answer each question in 4–8 sentences, in your own words.
+
+1. List your tests (at least 3). For each: what it checks, and what bug it would catch.
+
+- validation.test.js checks if the checkout form works properly. It catches bugs like missing fields not showing errors or wrong pickup times being accepted.
+- MenuItemCard.test.jsx checks if the price is correct, the Add to cart button works, and sold out items cannot be added. It catches bugs where students can still add sold out food to their cart.
+- ProtectedRoute.test.jsx checks if guests are sent to the login page and logged in users can access the orders page. It catches bugs where users who are not logged in can still enter the orders page.
+
+2. Your deployment: the steps you ran, your live URL, and one problem you hit (e.g. 404 on refresh) with its fix.
+
+- I was already logged in to Firebase, so I started by running firebase init hosting. I selected my project campuseats-2418986, set the public folder to dist, and chose Yes for single-page app. After that, I checked my firebase.json, added the deploy script and ran npm run deploy. My live website is https://campuseats-2418986.web.app . 
+- One problem I faced was when I tried to Continue with Google on my phone, it showed an error saying "Unable to process request due to missing initial state". So I fixed it by changing the URL to the correct one.
+
+3. One decision from Weeks 5–8 you would make differently now, and why.
+
+- What I would change is how I made the dietary filter in Week 6. For example, if a student selects Vegetarian and Dairy free, I wanted the filter to only show food that matches BOTH tags. But my filter was showing food that matched either one of the tags. So, in Week 8, I added another function called filterByAllTags to fix this problem. 
+- If I could do it again, I would plan how the filter should work first
