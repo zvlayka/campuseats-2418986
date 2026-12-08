@@ -26,3 +26,10 @@ Add a new section every week, before you tag. Did not use AI? Write "None" under
 - What I asked for: Whats wrong with my cart. Why does only that page turn into a blank white screen.
 - What I kept, changed or rejected, and why: It says there's an error in my vendors.json file, and I need to fix it. The error seems to be in the price section. It says that the price field should be free of punctuation since punctuation is only meant for text
 - One thing the AI got wrong and how I fixed it: Based on my cafe opening hours and the current local time, my cafe should be closed but the AI still show it as open
+
+## Week 5 
+
+- Tool(s): Claude
+- What I asked for: How to set up .env.local and firebase.js, and to explain the parts that I did not understand clearly.
+- What I kept, changed or rejected, and why: I kept the AuthProvider, LoginPage, RegisterPage, and ProtectedRoute code from the lab sheet. I also made the pages rebuild whenever the user changes because my storage only reads the data once.
+- One thing the AI got wrong and how I fixed it: I think none
