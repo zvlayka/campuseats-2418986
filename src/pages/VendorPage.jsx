@@ -46,7 +46,7 @@ function VendorMenu({ savedTags = [], onSaveTags }) {
   if (!vendor) return <p>Vendor not found. <Link to="/">Back to vendors</Link></p>
 
   const shown = filteredMenu ?? menu 
-  const items = shown.map((item) => ({ ...item, vendorName: vendor.name }))
+    const items = shown.map((item) => ({ ...item, vendorName: vendor.name, vendorOwnerUid: vendor.ownerUid ?? null }))
 
   return (
     <section>
