@@ -39,3 +39,30 @@ Answer each question in 4–8 sentences, in your own words.
 
 Bug I hit this week: 
 - When I first clicked Load demo data on the /seed page, it showed an error saying "Missing or insufficient permissions"
+
+# Week 7 reflection
+
+Answer each question in 4–8 sentences, in your own words.
+
+1. Copy one rule from your firestore.rules (the order or the menu rule) and explain it line by line: who is allowed, and which condition stops everyone else.
+
+    match /menu/{itemId} {
+      allow read: if true;
+      allow write: if isAdmin() || (signedIn() && vendorOwner(vendorId) == request.auth.uid);
+    }
+
+- The first line means this rule applies to every menu item under a vendor. 
+- allow read: if true means anyone can view the menu, even if they haven't logged in. 
+- allow write means only admins or the shop owner can add, edit or delete menu items, including the price and tags. 
+- The condition start from isAdmin() is where the condition stop everyone else
+
+2. For users, vendors, menu and orders: who can read and who can write each one, according to your rules?
+
+- users: The user themselves and admins can read the user information. Users can create their own student account and update their profile, but they cannot change their role. Only admins can change roles or delete users.
+- vendors: Everyone can see approved shops. Owners can update their shop details but cannot change the owner or approval status. Admins can do everything.
+- menu: Everyone can view the menu. Only the shop owner and admins can add, edit or delete menu items.
+- orders: The student who made the order, the shop owner and admins can read the orders. Students can create their own orders. Shop owners can update the order status, while students can only change the pickup time or cancel an order that is still Received.
+
+3. Why is hiding the vendor buttons in React not enough to stop a student changing a menu price? What actually stops it?
+
+- It only hides things on the website. A student can still open the browser console and try to change the menu price directly. The real protection comes from firestore.rules because Firestore checks every request before allowing someone to change the data. 

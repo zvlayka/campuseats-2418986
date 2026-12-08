@@ -40,3 +40,10 @@ Add a new section every week, before you tag. Did not use AI? Write "None" under
 - What I asked for: How to fix the "Missing or insufficient permissions" error when seeding
 - What I kept, changed or rejected, and why: I kept the services layer from the lab sheet. For my feature, I added subscribeToMenuByTags and a useMenuByTags hook. I also kept my Week 5 work, where each user can save their own ticked tags. 
 - One thing the AI got wrong and how I fixed it: I think none
+
+## Week 7
+
+- Tool(s): Claude
+- What I asked for: Help with the vendor dashboard and my feature
+- What I kept, changed or rejected, and why: For my feature, I added tag checkboxes to the dashboard for adding and editing items and a setItemTags function. 
+- One thing the AI got wrong and how I fixed it: The CSS was not quite right so I fixed the styling myself

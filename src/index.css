@@ -188,3 +188,13 @@ a.card:hover { border-color: var(--green-light); }
 .tag-ticks { display: flex; flex-wrap: wrap; gap: 0.3rem 0.8rem; font-size: 0.85rem; }
 .tag-ticks label { display: flex; align-items: center; gap: 0.25rem; }
 .tag-ticks input { width: auto; }
+
+.dash-grid .cart-line {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 0.5rem;
+  align-items: center;
+}
+.dash-grid .tag-ticks {
+  grid-column: 1 / -1;
+}
