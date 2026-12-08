@@ -184,3 +184,7 @@ a.card:hover { border-color: var(--green-light); }
 
 .dash-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem; }
 @media (max-width: 700px) { .dash-grid { grid-template-columns: 1fr; } }
+
+.tag-ticks { display: flex; flex-wrap: wrap; gap: 0.3rem 0.8rem; font-size: 0.85rem; }
+.tag-ticks label { display: flex; align-items: center; gap: 0.25rem; }
+.tag-ticks input { width: auto; }

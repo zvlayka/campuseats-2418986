@@ -86,3 +86,7 @@ export async function seedDemoData(vendors) {
   }
   await batch.commit()
 }
+
+// Week 7 
+export const setItemTags = (vendorId, itemId, tags) =>
+  updateDoc(doc(db, 'vendors', vendorId, 'menu', itemId), { tags })
